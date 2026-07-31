@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Umaeshwer Shankar</title>
+  <meta name="description" content="Education and experience of Umaeshwer Shankar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">u<span>.</span>shankar</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="../assets/ShankarUmaeshwer_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="3" y1="6" x2="21" y2="6"/>
+      <line x1="3" y1="12" x2="21" y2="12"/>
+      <line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
+  </button>
+</nav>
+
+<main class="container">
+  <header class="page-header">
+    <h1>About</h1>
+    <p>Three years building ML systems end-to-end at Tiger Analytics — from feature pipelines and model training to deployment and monitoring. Now at USC pursuing my MS in Applied Data Science, focused on LLMs, intelligent agents, and the infrastructure that makes AI reliable in production.</p>
+  </header>
+
+  <div class="dag-legend">
+    <span class="dag-legend-item">
+      <span class="dag-dot edu-dot"></span>Education
+    </span>
+    <span class="dag-legend-item">
+      <span class="dag-dot exp-dot"></span>Experience
+    </span>
+  </div>
+
+  <div id="dag-wrapper">
+    <div class="dag-grid" id="dag-grid">
+
+      <div class="dag-node edu-node" id="n-btech">
+        <span class="dag-node-label">Education</span>
+        <h3>B.Tech in Electrical Engineering</h3>
+        <p class="dag-org">IIT Tirupati, India</p>
+        <p class="dag-period">Jun 2018 – Jul 2022</p>
+        <p class="dag-meta">GPA: 8.99 / 10</p>
+      </div>
+
+      <div class="dag-node exp-node" id="n-analyst">
+        <span class="dag-node-label">Experience</span>
+        <h3>Analyst – ML Engineering</h3>
+        <p class="dag-org">Tiger Analytics</p>
+        <p class="dag-period">Jun 2022 – Jun 2023</p>
+      </div>
+
+      <div class="dag-node exp-node" id="n-senior">
+        <span class="dag-node-label">Experience</span>
+        <h3>Senior Analyst – ML Engineering</h3>
+        <p class="dag-org">Tiger Analytics</p>
+        <p class="dag-period">Jul 2023 – Jan 2025</p>
+      </div>
+
+      <div class="dag-node exp-node" id="n-mleng">
+        <span class="dag-node-label">Experience</span>
+        <h3>Machine Learning Engineer</h3>
+        <p class="dag-org">Tiger Analytics</p>
+        <p class="dag-period">Jan 2025 – Jun 2025</p>
+      </div>
+
+      <div class="dag-node edu-node" id="n-ms">
+        <span class="dag-node-label">Education</span>
+        <h3>M.S. in Applied Data Science</h3>
+        <p class="dag-org">University of Southern California</p>
+        <p class="dag-period">Aug 2025 – May 2027</p>
+        <p class="dag-meta">GPA: 4.0 / 4.0</p>
+      </div>
+
+    </div>
+    <svg class="dag-svg" id="dag-svg" aria-hidden="true"></svg>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Umaeshwer Shankar &nbsp;·&nbsp; Made with ♥ and AI</p>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  function drawDAG() {
+    var svg = document.getElementById('dag-svg');
+    var wrapper = document.getElementById('dag-wrapper');
+    if (!svg || !wrapper) return;
+
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+
+    var wr = wrapper.getBoundingClientRect();
+    svg.setAttribute('width', wr.width);
+    svg.setAttribute('height', wr.height);
+
+    var ns = 'http://www.w3.org/2000/svg';
+    var defs = document.createElementNS(ns, 'defs');
+    defs.innerHTML =
+      '<marker id="arr-edu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">' +
+        '<path d="M0,0 L10,5 L0,10 z" fill="#a5b4fc"/>' +
+      '</marker>' +
+      '<marker id="arr-exp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">' +
+        '<path d="M0,0 L10,5 L0,10 z" fill="#6ee7b7"/>' +
+      '</marker>';
+    svg.appendChild(defs);
+
+    function box(id) {
+      var el = document.getElementById(id);
+      if (!el) return null;
+      var r = el.getBoundingClientRect();
+      return {
+        t: r.top - wr.top,
+        l: r.left - wr.left,
+        r: r.right - wr.left,
+        b: r.bottom - wr.top,
+        cx: r.left - wr.left + r.width / 2,
+        cy: r.top - wr.top + r.height / 2
+      };
+    }
+
+    function edge(x1, y1, x2, y2, cpx1, cpy1, cpx2, cpy2, stroke, marker) {
+      var p = document.createElementNS(ns, 'path');
+      p.setAttribute('d',
+        'M' + x1 + ',' + y1 +
+        ' C' + cpx1 + ',' + cpy1 +
+        ' ' + cpx2 + ',' + cpy2 +
+        ' ' + x2 + ',' + y2
+      );
+      p.setAttribute('fill', 'none');
+      p.setAttribute('stroke', stroke);
+      p.setAttribute('stroke-width', '1.5');
+      p.setAttribute('stroke-dasharray', '5 3');
+      p.setAttribute('marker-end', 'url(#' + marker + ')');
+      svg.appendChild(p);
+    }
+
+    var bt = box('n-btech'), an = box('n-analyst'),
+        sn = box('n-senior'), ml = box('n-mleng'), ms = box('n-ms');
+    if (!bt || !an || !sn || !ml || !ms) return;
+
+    var mid = (an.r + bt.l) / 2;
+
+    // B.Tech → Analyst  (edu bottom-right → exp upper-left, upward S-curve)
+    edge(bt.l, bt.cy, an.r, an.cy,   mid, bt.cy,   mid, an.cy,  '#a5b4fc', 'arr-edu');
+
+    // Analyst → Senior  (exp→exp, upward in same column)
+    var m1 = (an.t + sn.b) / 2;
+    edge(an.cx, an.t, sn.cx, sn.b,   an.cx, m1,   sn.cx, m1,   '#6ee7b7', 'arr-exp');
+
+    // Senior → ML Eng   (exp→exp, upward in same column)
+    var m2 = (sn.t + ml.b) / 2;
+    edge(sn.cx, sn.t, ml.cx, ml.b,   sn.cx, m2,   ml.cx, m2,   '#6ee7b7', 'arr-exp');
+
+    // ML Eng → M.S.     (exp left → edu right, rightward across same row)
+    var midH = (ml.r + ms.l) / 2;
+    edge(ml.r, ml.cy, ms.l, ms.cy,   midH, ml.cy,   midH, ms.cy,  '#a5b4fc', 'arr-edu');
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', drawDAG);
+  } else {
+    drawDAG();
+  }
+  window.addEventListener('resize', drawDAG);
+})();
+</script>
+</body>
+</html>
