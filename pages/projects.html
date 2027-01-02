@@ -3,107 +3,99 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects — Umaeshwer Shankar</title>
-  <meta name="description" content="Projects and tech writing by Umaeshwer Shankar." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <title>Projects by Umaeshwer Shankar</title>
+  <meta name="description" content="A Yelp recommender, racing game analytics, a dynamic pricing engine, a document Q&amp;A agent and ocean temperature forecasting." />
+  <link rel="canonical" href="https://umaeshwer.github.io/pages/projects.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Projects by Umaeshwer Shankar" />
+  <meta property="og:description" content="A Yelp recommender, racing game analytics, a dynamic pricing engine, a document Q&amp;A agent and ocean temperature forecasting." />
+  <meta property="og:url" content="https://umaeshwer.github.io/pages/projects.html" />
+  <meta property="og:image" content="https://umaeshwer.github.io/assets/share.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../css/style.css" />
 </head>
 <body>
 
-<nav>
-  <a href="../index.html" class="nav-logo">u<span>.</span>shankar</a>
-  <ul class="nav-links" id="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="skills.html">Skills</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="blog.html">Blog</a></li>
-    <li><a href="../assets/ShankarUmaeshwer_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-      <line x1="3" y1="6" x2="21" y2="6"/>
-      <line x1="3" y1="12" x2="21" y2="12"/>
-      <line x1="3" y1="18" x2="21" y2="18"/>
-    </svg>
-  </button>
-</nav>
+<a class="skip" href="#main">Skip to content</a>
 
-<main class="container">
-  <header class="page-header">
-    <h1>Projects</h1>
-    <p>Things I've built. Source code on <a href="https://github.com/umaeshwer" target="_blank" rel="noopener">GitHub</a>.</p>
-  </header>
-
-  <!-- ── Projects ── -->
-  <p class="section-title">Projects</p>
-  <div class="card-grid">
-
-    <div class="card">
-      <p class="card-label">AI / RAG</p>
-      <h3>Resume Querying Agent</h3>
-      <p>Graph-based retrieval and reasoning workflow for querying candidate resumes against open job positions. Integrated FLAN-T5 with a FAISS vector store, cutting query response time by 60% (5 mins → 2 mins).</p>
-      <div class="skills" style="margin-top:0; margin-bottom:1rem;">
-        <span class="chip">LangChain</span>
-        <span class="chip">LangGraph</span>
-        <span class="chip">FAISS</span>
-        <span class="chip">Streamlit</span>
-      </div>
-      <div class="card-links">
-        <a href="https://github.com/umaeshwer" target="_blank" rel="noopener">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          GitHub
-        </a>
-      </div>
-    </div>
-
-    <div class="card">
-      <p class="card-label">Full Stack</p>
-      <h3>Dynamic Pricing E-Commerce App</h3>
-      <p>NoSQL-backed e-commerce platform with a dynamic surge pricing engine driven by real-time web traffic. Built for low-latency, high-throughput writes using ScyllaDB and Docker, with a Streamlit frontend.</p>
-      <div class="skills" style="margin-top:0; margin-bottom:1rem;">
-        <span class="chip">ScyllaDB</span>
-        <span class="chip">Docker</span>
-        <span class="chip">CQL</span>
-        <span class="chip">Streamlit</span>
-        <span class="chip">Python</span>
-      </div>
-      <div class="card-links">
-        <a href="https://github.com/umaeshwer" target="_blank" rel="noopener">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          GitHub
-        </a>
-      </div>
-    </div>
-
-    <div class="card">
-      <p class="card-label">Data Science</p>
-      <h3>ICOADS Ocean Time Series Analysis</h3>
-      <p>Ingested and analysed 1.5M+ ocean weather observations from the NOAA ICOADS dataset on BigQuery. Built a SARIMAX model for Sea Surface Temperature forecasting, achieving RMSE ≤ 0.4 °C via K-Fold CV.</p>
-      <div class="skills" style="margin-top:0; margin-bottom:1rem;">
-        <span class="chip">BigQuery</span>
-        <span class="chip">SQL</span>
-        <span class="chip">Seaborn</span>
-        <span class="chip">Statsmodels</span>
-      </div>
-      <div class="card-links">
-        <a href="https://github.com/umaeshwer" target="_blank" rel="noopener">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          GitHub
-        </a>
-      </div>
-    </div>
-
+<header class="site-head">
+  <div class="wrap">
+    <a class="site-name" href="../index.html">Umaeshwer Shankar</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="../assets/ShankarUmaeshwer_Resume.pdf">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </div>
+</header>
+
+<main id="main">
+<div class="wrap page-top">
+  <h1>Projects</h1>
+  <p>Things I've built outside client work. More on <a href="https://github.com/umaeshwer">GitHub</a>.</p>
+</div>
+
+<article class="wrap split project" id="yelp">
+  <div><h2>Yelp restaurant recommender</h2><p class="muted">XGBoost, Apache Spark</p><p class="muted">Nov 2026 – Dec 2026</p></div>
+  <div>
+    <p>Predicts the star rating a user will give a business, using a hybrid of collaborative filtering and XGBoost. It reaches an RMSE of 0.961 on 142,000 user and business pairs.</p>
+    <p>The model uses more than 120 features built from six Yelp datasets with Spark. Rating features are computed out of fold, so a training row never sees its own answer. I tested TF-IDF, review sentiment and matrix factorization too, and dropped them because they added runtime without improving accuracy.</p>
+    <p class="links"><a href="https://github.com/umaeshwer/YelpRecommenderSystem">Code on GitHub</a></p>
+  </div>
+</article>
+
+<article class="wrap split project" id="racing-game">
+  <div><h2>Racing game analytics</h2><p class="muted">C#, Unity, JavaScript, Google Apps Script</p><p class="muted">Sep 2026 – Dec 2026</p></div>
+  <div>
+    <p>Live analytics for a browser racing game my team built in Unity. The game sends five types of gameplay event to Google Sheets, and a dashboard shows pickup rates by fuel type and lane spacing. Test sessions from the editor are left out.</p>
+    <p>I also ran an A/B test on how far apart fuel pickups should be, comparing 3.5 m with 4.5 m on collection rate with a two-proportion z-test.</p>
+    <p class="links"><a href="https://i-can-t-unity.github.io/fart-fuel-racer-game/">Play the game</a><a href="https://github.com/I-Can-t-Unity/fart-fuel-racer-game">Code on GitHub</a></p>
+  </div>
+</article>
+
+<article class="wrap split project" id="pricing">
+  <div><h2>Dynamic pricing engine</h2><p class="muted">Python, FastAPI, ScyllaDB, Docker, Streamlit</p><p class="muted">Mar 2026 – May 2026</p></div>
+  <div>
+    <p>An e-commerce backend that changes prices as shoppers arrive. Page views, cart adds and checkouts flow into FastAPI, which weighs each event, recalculates the price and stores it in ScyllaDB. A Streamlit dashboard tracks more than 10 product metrics live for sellers.</p>
+    <p>Popular products are the hard part, because every visitor's events land on the same product. Writes are spread across 10 partitions per product so no single one becomes a bottleneck.</p>
+    <p class="links"><a href="https://github.com/umaeshwer/DynamicPricingApp">Code on GitHub</a><a href="../index.html#pricing-demo">Try the formula</a></p>
+  </div>
+</article>
+
+<article class="wrap split project" id="document-agent">
+  <div><h2>Document Q&amp;A agent</h2><p class="muted">LangGraph, LangChain, FAISS, Transformers, Streamlit</p><p class="muted">Dec 2025</p></div>
+  <div>
+    <p>Upload documents, then get summaries or ask questions. The agent retrieves the most relevant passages and answers only from those, or says it doesn't know.</p>
+    <p>At first it said "I don't know" to everything. The question came after the retrieved text, so flan-T5's 512-token limit was cutting it off. Putting the question first fixed it. On a 50-question benchmark, including 10 with no answer in the documents, it reaches 77.5% exact match and a token F1 of 0.847.</p>
+    <p class="links"><a href="https://github.com/umaeshwer/DocumentSummaryAgent">Code on GitHub</a></p>
+  </div>
+</article>
+
+<article class="wrap split project" id="ocean">
+  <div><h2>Ocean temperature forecasting</h2><p class="muted">Google Cloud, SQL, Statsmodels, Seaborn</p><p class="muted">Oct 2025 – Dec 2025</p></div>
+  <div>
+    <p>Forecasts sea surface temperature from more than 1.5 million NOAA observations, using BigQuery and SQL window functions.</p>
+    <p>The SARIMAX model reaches an RMSE of 0.4 °C, validated with rolling-origin time-series cross-validation.</p>
+    <p class="links"><a href="https://github.com/alexyzha/ICOADS-Time-Series-Analysis">Code on GitHub</a></p>
+  </div>
+</article>
 </main>
 
-<footer>
-  <p>© 2026 Umaeshwer Shankar &nbsp;·&nbsp; Made with ♥ and AI</p>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>© 2027 Umaeshwer Shankar. Made with ♥ and AI.</p>
+    <ul>
+      <li><a href="mailto:umaeshwershankar@gmail.com">Email</a></li>
+      <li><a href="https://linkedin.com/in/umaeshwer">LinkedIn</a></li>
+      <li><a href="https://github.com/umaeshwer">GitHub</a></li>
+      <li><a href="https://leetcode.com/u/umaeshwer/">LeetCode</a></li>
+    </ul>
+  </div>
 </footer>
 
-<script src="../js/main.js"></script>
 </body>
 </html>
